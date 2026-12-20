@@ -1,6 +1,6 @@
 # Free, no-hassle APIs for a commercial app
 
-427 APIs from public-apis/public-apis that (1) allow commercial use on the free tier and (2) need nothing from the app's users: no sign-in, no account, no key of their own. Derived from a review of every API in that list for commercial-use terms; the 11 that require the user to log in (OAuth) were removed.
+426 APIs and 7 MCP servers from public-apis/public-apis that (1) allow commercial use on the free tier and (2) need nothing from the app's users: no sign-in, no account, no key of their own. Derived from a review of every API in that list for commercial-use terms; the 11 that require the user to log in (OAuth) were removed.
 
 **Key column:** *None* = call it directly. *Dev key* = you sign up once and ship the key with the app; users never see it. A shipped key can be extracted from the app, so for keys with tight quotas, route calls through a small proxy.
 **Credit column:** *Yes* = the license requires crediting the source in the app (usually an About/Sources screen is enough).
@@ -106,7 +106,7 @@ Not legal advice: confirm each API's terms page before building on it.
 |---|---|---|---|
 | [FileUp](https://github.com/RealSinaSnp/FileUp) | Temporary file hosting with upload API, expiration times, and view limits | None | No |
 
-## Cryptocurrency (12)
+## Cryptocurrency (11)
 
 | API | What it does | Key | Credit |
 |---|---|---|---|
@@ -118,7 +118,6 @@ Not legal advice: confirm each API's terms page before building on it.
 | [Leverage Ceiling](https://signalcheckerhq.org/leverage-ceiling/) | Daily highest leverage that 99% of real entries survived, 12 coins | None | Yes |
 | [MadeOnSol](https://madeonsol.com/developer) | Real-time Solana & Robinhood Chain KOL trades, deployer reputation, and DEX activity | Dev key | No |
 | [MarginPad](https://marginpad.io/free-crypto-api/) | Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges | None | No |
-| [OptimistFi Perps](https://optimistfi.com/perps/data) | Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema | None | Yes |
 | [SoloLuck](https://sololuck.io/api) | Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks | None | Yes |
 | [TronOrb](https://tronorb.com/developers/api) | TRON data: USDT TRC-20 fees, address checks, Tether freezes, dApp and exchange rankings | None | Yes |
 | [XRPL.to](https://xrpl.to/docs) | XRP Ledger token prices, holders, trades and NFT data | None | Yes |
@@ -648,3 +647,17 @@ Not legal advice: confirm each API's terms page before building on it.
 | [WeatherAPI](https://www.weatherapi.com/) | Weather API with other stuff like Astronomy and Geolocation API | Dev key | No |
 | [WeatherTotals](https://weathertotals.com/api) | Measured US snow, rain, hail and aurora totals by state and city | None | Yes |
 | [World Time & Weather](https://worldtimeweather.com/api.html) | Current weather, local time, UTC offset and DST rules for 400 cities as static JSON | None | No |
+
+## MCP Servers (7)
+
+From the repo's separate MCP Servers section: no user login, reachable over HTTP (so an app can call them; stdio-only servers need a computer and were excluded). Apple's on-device model doesn't speak MCP natively; wrap each one in a Foundation Models `Tool` that makes the HTTP call.
+
+| MCP server | What it does | Key | Credit |
+|---|---|---|---|
+| [Geo Govoy](https://geo.govoy.es/) | Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes | Dev key | Yes |
+| [Inbox eSIM](https://inboxesim.com/llms.txt) | Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone | None | Yes |
+| [LucyESL](https://lucyesl.com/developers) | English-teaching jobs in South Korea with pay, hours and housing as facts, plus salary statistics | None | Yes |
+| [Oil & Miles](https://oilandmiles.com/developers) | US car data for agents: OBD-II code meanings, coolant specs, repair costs, warranty extensions | None | Yes |
+| [Scigantic](https://scigantic.com/blog/scigantic-mcp-server) | Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry | None | Yes |
+| [TRTcompare](https://trtcompare.co/data) | US online testosterone (TRT) clinic cash prices, first-year costs and public records, each dated | None | Yes |
+| [US Recalls](https://recallsapi.com/docs/mcp) | Check US recalls from 9 agencies by UPC, model, NDC, lot or VIN; 4 read-only tools | Dev key | No |
